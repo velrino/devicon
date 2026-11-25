@@ -56,7 +56,7 @@
       <h3>(Super) Quick Setup</h3>
       <h5>First select an icon on the right, then select the version below and copy/paste the code into your project.</h5>
       <ul>
-        <li>
+        <li ng-if="selectedIcon.font.length">
           <h4>
             Font versions 
             <span>
@@ -211,7 +211,8 @@
       <ul class="cbp-ig-grid">
         <li data-ng-repeat="icon in filtered = (icons | filter:search)">
           <span ng-class="{'selected': icon.selected}" ng-click="selectIcon(icon)">
-            <i class="cbp-ig-icon devicon-{{icon.main}}"></i>
+            <i ng-if="icon.main" class="cbp-ig-icon devicon-{{icon.main}}"></i>
+            <img ng-if="!icon.main" class="cbp-ig-icon cbp-ig-svg" ng-src="{{baseUrl}}icons/{{icon.name}}/{{icon.name}}-{{icon.svg[0]}}.svg" alt="">
             <h3 class="cbp-ig-title">{{icon.name}}</h3>
           </span>
         </li>

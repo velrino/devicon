@@ -2361,6 +2361,25 @@
         "aliases": []
     },
     {
+        "name": "cloudtasks",
+        "altnames": [
+            "google cloud tasks"
+        ],
+        "tags": [
+            "google cloud",
+            "queue",
+            "task scheduling"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": []
+        },
+        "color": "#4285F4",
+        "aliases": []
+    },
+    {
         "name": "cmake",
         "altnames": [],
         "tags": [
@@ -4897,6 +4916,25 @@
                 "alias": "line-wordmark"
             }
         ]
+    },
+    {
+        "name": "gemini",
+        "altnames": [
+            "google gemini"
+        ],
+        "tags": [
+            "google",
+            "ai",
+            "llm"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": []
+        },
+        "color": "#3186FF",
+        "aliases": []
     },
     {
         "name": "gentoo",
@@ -10914,6 +10952,23 @@
         "aliases": []
     },
     {
+        "name": "posthog",
+        "altnames": [],
+        "tags": [
+            "product analytics",
+            "telemetry",
+            "feature flags"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": []
+        },
+        "color": "#E5A42A",
+        "aliases": []
+    },
+    {
         "name": "postman",
         "altnames": [],
         "tags": [
@@ -12318,6 +12373,25 @@
                 "alias": "plain"
             }
         ]
+    },
+    {
+        "name": "revenuecat",
+        "altnames": [
+            "revenue cat"
+        ],
+        "tags": [
+            "mobile",
+            "subscriptions",
+            "in-app purchases"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": []
+        },
+        "color": "#F25A5A",
+        "aliases": []
     },
     {
         "name": "rexx",
@@ -13730,6 +13804,23 @@
         "aliases": []
     },
     {
+        "name": "stripe",
+        "altnames": [],
+        "tags": [
+            "payments",
+            "checkout",
+            "billing"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": []
+        },
+        "color": "#635BFF",
+        "aliases": []
+    },
+    {
         "name": "styledcomponents",
         "altnames": [
             "Styled Components",
@@ -15122,6 +15213,23 @@
         ]
     },
     {
+        "name": "uploadcare",
+        "altnames": [],
+        "tags": [
+            "file uploads",
+            "storage",
+            "cdn"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": []
+        },
+        "color": "#FFCF3E",
+        "aliases": []
+    },
+    {
         "name": "uv",
         "altnames": [],
         "tags": [
@@ -15409,6 +15517,26 @@
                 "alias": "plain"
             }
         ]
+    },
+    {
+        "name": "vertexai",
+        "altnames": [
+            "vertex ai",
+            "google cloud vertex ai"
+        ],
+        "tags": [
+            "google cloud",
+            "ai",
+            "machine learning"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": []
+        },
+        "color": "#4285F4",
+        "aliases": []
     },
     {
         "name": "vertx",

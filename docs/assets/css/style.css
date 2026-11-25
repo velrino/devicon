@@ -95,6 +95,10 @@ a:hover {
   transition: -moz-transform 0.2s;
   transition: transform 0.2s; }
 
+.cbp-ig-svg {
+  width: 6em;
+  margin: 0 auto; }
+
 .cbp-ig-icon:before {
   font-family: 'devicon';
   font-size: 6em;
