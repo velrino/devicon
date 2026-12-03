@@ -1254,6 +1254,34 @@
         ]
     },
     {
+        "name": "awscognito",
+        "altnames": [
+            "aws cognito"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "user",
+            "pools",
+            "identity"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#DD344C",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
