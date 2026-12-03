@@ -1956,6 +1956,29 @@
         "aliases": []
     },
     {
+        "name": "azureapim",
+        "altnames": [
+            "azure api management"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "apim",
+            "gateway"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#32d4f5",
+        "aliases": []
+    },
+    {
         "name": "azuredatafactory",
         "altnames": [
             "azure data factory"
