@@ -1,0 +1,24 @@
+name: Validate icon collection
+on:
+  pull_request:
+    paths:
+      - 'devicon.json'
+      - 'icons/**'
+      - '.github/scripts/check_changed_icons.py'
+      - '.github/workflows/check_changed_icons.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate changed catalog entries and SVG variants
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: python3 .github/scripts/check_changed_icons.py "$BASE_SHA"
