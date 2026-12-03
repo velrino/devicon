@@ -6398,6 +6398,28 @@
         "aliases": []
     },
     {
+        "name": "gcpfunctions",
+        "altnames": [
+            "google cloud run functions"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "serverless"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
