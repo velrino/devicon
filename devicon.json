@@ -18137,6 +18137,32 @@
         "aliases": []
     },
     {
+        "name": "websockets",
+        "altnames": [
+            "websocket"
+        ],
+        "tags": [
+            "websocket",
+            "protocol",
+            "realtime"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#231f20",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "webstorm",
         "altnames": [],
         "tags": [
