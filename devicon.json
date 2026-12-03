@@ -2239,6 +2239,30 @@
         "aliases": []
     },
     {
+        "name": "azurepostgres",
+        "altnames": [
+            "azure database for postgresql"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "postgres",
+            "flexible",
+            "server"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#f2f2f2",
+        "aliases": []
+    },
+    {
         "name": "azuresqldatabase",
         "altnames": [
             "azure-sql-database"
