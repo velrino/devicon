@@ -6420,6 +6420,29 @@
         "aliases": []
     },
     {
+        "name": "gcpgke",
+        "altnames": [
+            "google cloud kubernetes engine"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "gke",
+            "containers"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ea4335",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
