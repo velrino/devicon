@@ -1116,6 +1116,33 @@
         ]
     },
     {
+        "name": "awsaurora",
+        "altnames": [
+            "aws aurora"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "postgres",
+            "mysql"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#C925D1",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
