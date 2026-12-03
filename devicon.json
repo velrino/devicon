@@ -6686,17 +6686,27 @@
             "google gemini"
         ],
         "tags": [
-            "google",
-            "ai",
-            "llm"
+            "AI",
+            "llm",
+            "assistant"
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
             ],
-            "font": []
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
         },
-        "color": "#3186FF",
+        "color": "#3581E5",
         "aliases": []
     },
     {
