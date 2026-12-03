@@ -1729,6 +1729,32 @@
         ]
     },
     {
+        "name": "awssecretsmanager",
+        "altnames": [
+            "aws secrets manager"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "credentials"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#DD344C",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
