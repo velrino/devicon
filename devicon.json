@@ -1591,6 +1591,33 @@
         ]
     },
     {
+        "name": "awslightsail",
+        "altnames": [
+            "aws lightsail"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "vps",
+            "hosting"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
