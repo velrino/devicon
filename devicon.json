@@ -6351,6 +6351,30 @@
         "aliases": []
     },
     {
+        "name": "gcpdataflow",
+        "altnames": [
+            "google cloud dataflow"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "apache",
+            "beam",
+            "pipelines"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
