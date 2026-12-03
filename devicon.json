@@ -2025,6 +2025,31 @@
         "aliases": []
     },
     {
+        "name": "azureblobstorage",
+        "altnames": [
+            "azure blob storage"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "block",
+            "blobs",
+            "object",
+            "containers"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#0078d4",
+        "aliases": []
+    },
+    {
         "name": "azuredatafactory",
         "altnames": [
             "azure data factory"
