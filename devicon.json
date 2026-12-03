@@ -1564,6 +1564,33 @@
         ]
     },
     {
+        "name": "awslambda",
+        "altnames": [
+            "aws lambda"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "serverless",
+            "functions"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
