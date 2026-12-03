@@ -1396,6 +1396,34 @@
         ]
     },
     {
+        "name": "awseks",
+        "altnames": [
+            "aws eks"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elastic",
+            "kubernetes",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
