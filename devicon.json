@@ -6513,6 +6513,29 @@
         "aliases": []
     },
     {
+        "name": "gcpmonitoring",
+        "altnames": [
+            "google cloud monitoring"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "stackdriver",
+            "metrics"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#669df6",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
