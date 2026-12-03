@@ -11793,6 +11793,30 @@
         ]
     },
     {
+        "name": "onesignal",
+        "altnames": [],
+        "tags": [
+            "push",
+            "notifications",
+            "messaging"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#051b2c",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "openal",
         "altnames": [],
         "tags": [
