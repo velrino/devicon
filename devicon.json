@@ -6210,6 +6210,29 @@
         ]
     },
     {
+        "name": "gcpalloydb",
+        "altnames": [
+            "google cloud alloydb"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "postgresql",
+            "postgres"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#34a853",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
