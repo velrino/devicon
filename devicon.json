@@ -10307,6 +10307,26 @@
         "aliases": []
     },
     {
+        "name": "meshy",
+        "altnames": [],
+        "tags": [
+            "3d",
+            "modeling",
+            "ai"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#c5f955",
+        "aliases": []
+    },
+    {
         "name": "metabase",
         "altnames": [],
         "tags": [
