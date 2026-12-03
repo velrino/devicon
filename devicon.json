@@ -2217,6 +2217,28 @@
         "aliases": []
     },
     {
+        "name": "azureopenai",
+        "altnames": [
+            "azure openai"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#3492e3",
+        "aliases": []
+    },
+    {
         "name": "azuresqldatabase",
         "altnames": [
             "azure-sql-database"
