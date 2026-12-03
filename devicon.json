@@ -1481,6 +1481,33 @@
         ]
     },
     {
+        "name": "awseventbridge",
+        "altnames": [
+            "aws eventbridge"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "event",
+            "bus"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
