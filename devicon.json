@@ -2353,6 +2353,29 @@
         "aliases": []
     },
     {
+        "name": "azurevm",
+        "altnames": [
+            "azure virtual machines"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "vm",
+            "compute"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#5ea0ef",
+        "aliases": []
+    },
+    {
         "name": "babel",
         "altnames": [
             "babeljs"
