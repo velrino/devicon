@@ -2195,6 +2195,28 @@
         "aliases": []
     },
     {
+        "name": "azuremonitor",
+        "altnames": [
+            "azure monitor"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "monitoring"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ffffff",
+        "aliases": []
+    },
+    {
         "name": "azuresqldatabase",
         "altnames": [
             "azure-sql-database"
