@@ -1452,6 +1452,35 @@
         ]
     },
     {
+        "name": "awselb",
+        "altnames": [
+            "aws elastic load balancing"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elb",
+            "alb",
+            "nlb",
+            "balancer"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
