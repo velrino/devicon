@@ -3590,9 +3590,12 @@
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "plain"
             ],
-            "font": []
+            "font": [
+                "plain"
+            ]
         },
         "color": "#4285F4",
         "aliases": []
