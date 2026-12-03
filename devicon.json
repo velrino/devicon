@@ -1340,6 +1340,34 @@
         ]
     },
     {
+        "name": "awsecr",
+        "altnames": [
+            "aws ecr"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elastic",
+            "container",
+            "registry"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
