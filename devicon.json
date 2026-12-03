@@ -1699,6 +1699,36 @@
         ]
     },
     {
+        "name": "awss3",
+        "altnames": [
+            "aws s3"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "simple",
+            "storage",
+            "service",
+            "buckets",
+            "object"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#7AA116",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
