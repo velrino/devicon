@@ -1226,6 +1226,34 @@
         ]
     },
     {
+        "name": "awscloudwatch",
+        "altnames": [
+            "aws cloudwatch"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "monitoring",
+            "metrics",
+            "logs"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
