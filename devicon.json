@@ -1910,6 +1910,29 @@
         "aliases": []
     },
     {
+        "name": "azureacr",
+        "altnames": [
+            "azure container registry"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "acr",
+            "images"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#767676",
+        "aliases": []
+    },
+    {
         "name": "azuredatafactory",
         "altnames": [
             "azure data factory"
