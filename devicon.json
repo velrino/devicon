@@ -17150,10 +17150,17 @@
             "svg": [
                 "original"
             ],
-            "font": []
+            "font": [
+                "original"
+            ]
         },
         "color": "#FFCF3E",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "uv",
