@@ -1200,6 +1200,32 @@
         ]
     },
     {
+        "name": "awscloudfront",
+        "altnames": [
+            "aws cloudfront"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "cdn"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
