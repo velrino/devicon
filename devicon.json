@@ -1673,6 +1673,32 @@
         ]
     },
     {
+        "name": "awsroute53",
+        "altnames": [
+            "aws route 53"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "dns"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
