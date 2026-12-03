@@ -1172,6 +1172,34 @@
         ]
     },
     {
+        "name": "awscloudformation",
+        "altnames": [
+            "aws cloudformation"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "infrastructure",
+            "as",
+            "code"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
