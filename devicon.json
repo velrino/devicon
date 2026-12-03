@@ -2124,6 +2124,30 @@
         "aliases": []
     },
     {
+        "name": "azurefiles",
+        "altnames": [
+            "azure files"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "file",
+            "shares",
+            "smb"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#eff6fd",
+        "aliases": []
+    },
+    {
         "name": "azuresqldatabase",
         "altnames": [
             "azure-sql-database"
