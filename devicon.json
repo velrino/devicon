@@ -14225,9 +14225,7 @@
     },
     {
         "name": "revenuecat",
-        "altnames": [
-            "revenue cat"
-        ],
+        "altnames": [],
         "tags": [
             "mobile",
             "subscriptions",
@@ -14237,10 +14235,17 @@
             "svg": [
                 "original"
             ],
-            "font": []
+            "font": [
+                "original"
+            ]
         },
         "color": "#F25A5A",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "rexx",
