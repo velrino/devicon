@@ -6329,6 +6329,28 @@
         "aliases": []
     },
     {
+        "name": "gcpbuild",
+        "altnames": [
+            "google cloud build"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "pipelines"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
