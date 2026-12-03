@@ -2002,6 +2002,29 @@
         "aliases": []
     },
     {
+        "name": "azureappservice",
+        "altnames": [
+            "azure app service"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "web",
+            "apps"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#5ea0ef",
+        "aliases": []
+    },
+    {
         "name": "azuredatafactory",
         "altnames": [
             "azure data factory"
