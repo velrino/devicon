@@ -6233,6 +6233,29 @@
         "aliases": []
     },
     {
+        "name": "gcpapigee",
+        "altnames": [
+            "google cloud apigee"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "api",
+            "management"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#4285f4",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
