@@ -1062,6 +1062,33 @@
         ]
     },
     {
+        "name": "awsamplify",
+        "altnames": [
+            "aws amplify"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "frontend",
+            "hosting"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#DD344C",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
