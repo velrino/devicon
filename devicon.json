@@ -6256,6 +6256,28 @@
         "aliases": []
     },
     {
+        "name": "gcpartifactregistry",
+        "altnames": [
+            "google cloud artifact registry"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "container"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#3367d6",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
