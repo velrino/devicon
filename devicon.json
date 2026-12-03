@@ -15669,10 +15669,17 @@
             "svg": [
                 "original"
             ],
-            "font": []
+            "font": [
+                "original"
+            ]
         },
         "color": "#635BFF",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "styledcomponents",
