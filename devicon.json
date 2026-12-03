@@ -1089,6 +1089,33 @@
         ]
     },
     {
+        "name": "awsapigateway",
+        "altnames": [
+            "aws api gateway"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "http",
+            "rest"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
