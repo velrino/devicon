@@ -6584,6 +6584,32 @@
         "aliases": []
     },
     {
+        "name": "gcpsecretmanager",
+        "altnames": [
+            "google cloud secret manager"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "secrets"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#4285f4",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
