@@ -5148,6 +5148,31 @@
         "aliases": []
     },
     {
+        "name": "elevenlabs",
+        "altnames": [],
+        "tags": [
+            "voice",
+            "speech",
+            "audio",
+            "ai"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "eleventy",
         "altnames": [
             "11ty"
