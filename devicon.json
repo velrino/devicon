@@ -6375,6 +6375,29 @@
         "aliases": []
     },
     {
+        "name": "gcpfirestore",
+        "altnames": [
+            "google cloud firestore"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "firebase",
+            "nosql"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
