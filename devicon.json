@@ -1282,6 +1282,35 @@
         ]
     },
     {
+        "name": "awsebs",
+        "altnames": [
+            "aws ebs"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elastic",
+            "block",
+            "store",
+            "volumes"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#7AA116",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
