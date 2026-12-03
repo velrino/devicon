@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="scale(7.11111)">
+    <defs>
+      <linearGradient id="azurevnet-original__a" x1="9.88" x2="11.52" y1="8.59" y2="10.23" gradientTransform="rotate(-.08 -285.464 -1454.08)" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#86d633"/>
+        <stop offset="1" stop-color="#5e9624"/>
+      </linearGradient>
+      <linearGradient id="azurevnet-original__b" x1="6.18" x2="7.81" y1="8.59" y2="10.23" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#86d633"/>
+        <stop offset="1" stop-color="#5e9624"/>
+      </linearGradient>
+      <linearGradient id="azurevnet-original__c" x1="2.48" x2="4.11" y1="8.59" y2="10.23" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#86d633"/>
+        <stop offset="1" stop-color="#5e9624"/>
+      </linearGradient>
+    </defs>
+    <circle cx="12.74" cy="8.99" r="1.16" fill="url(#azurevnet-original__a)"/>
+    <circle cx="9.04" cy="9" r="1.16" fill="url(#azurevnet-original__b)"/>
+    <circle cx="5.34" cy="9" r="1.16" fill="url(#azurevnet-original__c)"/>
+    <path fill="#50e6ff" d="m6.1821 13.6376-.6637.6656a.3.3 0 0 1-.4243.0006L.1799 9.4033a.6.6 0 0 1-.0012-.8485l.6638-.6656 5.339 5.3241a.3.3 0 0 1 .0006.4243"/>
+    <path fill="#1490df" d="m5.418 3.7082.6655.6638a.3.3 0 0 1 .0006.4242L.8377 10.0574.172 9.3936a.6.6 0 0 1-.0011-.8485l4.8227-4.8363a.3.3 0 0 1 .4243-.0006"/>
+    <path fill="#50e6ff" d="m17.1567 7.88.6637.6657a.6.6 0 0 1-.0012.8485l-4.9141 4.9005a.3.3 0 0 1-.4243-.0006l-.6638-.6656a.3.3 0 0 1 .0006-.4243z"/>
+    <path fill="#1490df" d="m17.8183 9.387-.6656.6638-5.2464-5.2611a.3.3 0 0 1 .0006-.4243l.6726-.6708a.3.3 0 0 1 .4243.0006l4.8228 4.8363a.6.6 0 0 1-.0012.8485Z"/>
+  </g>
+</svg>

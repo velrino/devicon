@@ -1062,6 +1062,809 @@
         ]
     },
     {
+        "name": "awsamplify",
+        "altnames": [
+            "aws amplify"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "frontend",
+            "hosting"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#DD344C",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsapigateway",
+        "altnames": [
+            "aws api gateway"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "http",
+            "rest"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsaurora",
+        "altnames": [
+            "aws aurora"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "postgres",
+            "mysql"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#C925D1",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsbedrock",
+        "altnames": [
+            "aws bedrock"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "foundation",
+            "models",
+            "generative",
+            "ai"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#01A88D",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awscloudformation",
+        "altnames": [
+            "aws cloudformation"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "infrastructure",
+            "as",
+            "code"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awscloudfront",
+        "altnames": [
+            "aws cloudfront"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "cdn"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awscloudwatch",
+        "altnames": [
+            "aws cloudwatch"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "monitoring",
+            "metrics",
+            "logs"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awscognito",
+        "altnames": [
+            "aws cognito"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "user",
+            "pools",
+            "identity"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#DD344C",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsebs",
+        "altnames": [
+            "aws ebs"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elastic",
+            "block",
+            "store",
+            "volumes"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#7AA116",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsec2",
+        "altnames": [
+            "aws ec2"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elastic",
+            "compute",
+            "instances",
+            "vm"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsecr",
+        "altnames": [
+            "aws ecr"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elastic",
+            "container",
+            "registry"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsecs",
+        "altnames": [
+            "aws ecs"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elastic",
+            "container",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awseks",
+        "altnames": [
+            "aws eks"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elastic",
+            "kubernetes",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awselasticache",
+        "altnames": [
+            "aws elasticache"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "redis",
+            "valkey",
+            "memcached"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#C925D1",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awselb",
+        "altnames": [
+            "aws elastic load balancing"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elb",
+            "alb",
+            "nlb",
+            "balancer"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awseventbridge",
+        "altnames": [
+            "aws eventbridge"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "event",
+            "bus"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsfargate",
+        "altnames": [
+            "aws fargate"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "serverless",
+            "containers"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsiam",
+        "altnames": [
+            "aws iam"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "identity",
+            "and",
+            "access",
+            "management"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#DD344C",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awslambda",
+        "altnames": [
+            "aws lambda"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "serverless",
+            "functions"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awslightsail",
+        "altnames": [
+            "aws lightsail"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "vps",
+            "hosting"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsrds",
+        "altnames": [
+            "aws rds"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "relational",
+            "database",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#C925D1",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsredshift",
+        "altnames": [
+            "aws redshift"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "warehouse",
+            "analytics"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsroute53",
+        "altnames": [
+            "aws route 53"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "dns"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awss3",
+        "altnames": [
+            "aws s3"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "simple",
+            "storage",
+            "service",
+            "buckets",
+            "object"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#7AA116",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awssecretsmanager",
+        "altnames": [
+            "aws secrets manager"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "credentials"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#DD344C",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awssns",
+        "altnames": [
+            "aws sns"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "simple",
+            "notification",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awssqs",
+        "altnames": [
+            "aws sqs"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "simple",
+            "queue",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsstepfunctions",
+        "altnames": [
+            "aws step functions"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "workflow",
+            "orchestration"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "awsvpc",
+        "altnames": [
+            "aws vpc"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "virtual",
+            "private"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
@@ -1104,6 +1907,146 @@
             ]
         },
         "color": "#0089D6",
+        "aliases": []
+    },
+    {
+        "name": "azureacr",
+        "altnames": [
+            "azure container registry"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "acr",
+            "images"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#767676",
+        "aliases": []
+    },
+    {
+        "name": "azureaks",
+        "altnames": [
+            "azure kubernetes service"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "aks",
+            "containers"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#341a6e",
+        "aliases": []
+    },
+    {
+        "name": "azureapim",
+        "altnames": [
+            "azure api management"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "apim",
+            "gateway"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#32d4f5",
+        "aliases": []
+    },
+    {
+        "name": "azureappinsights",
+        "altnames": [
+            "azure application insights"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "app",
+            "telemetry"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#cecece",
+        "aliases": []
+    },
+    {
+        "name": "azureappservice",
+        "altnames": [
+            "azure app service"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "web",
+            "apps"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#5ea0ef",
+        "aliases": []
+    },
+    {
+        "name": "azureblobstorage",
+        "altnames": [
+            "azure blob storage"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "block",
+            "blobs",
+            "object",
+            "containers"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#0078d4",
         "aliases": []
     },
     {
@@ -1158,6 +2101,191 @@
         "aliases": []
     },
     {
+        "name": "azureeventhubs",
+        "altnames": [
+            "azure event hubs"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "streaming",
+            "kafka"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#949494",
+        "aliases": []
+    },
+    {
+        "name": "azurefiles",
+        "altnames": [
+            "azure files"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "file",
+            "shares",
+            "smb"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#eff6fd",
+        "aliases": []
+    },
+    {
+        "name": "azurefunctions",
+        "altnames": [
+            "azure functions"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "serverless",
+            "function",
+            "apps"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#1490df",
+        "aliases": []
+    },
+    {
+        "name": "azurekeyvault",
+        "altnames": [
+            "azure key vault"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "keys",
+            "secrets"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ffffff",
+        "aliases": []
+    },
+    {
+        "name": "azuremonitor",
+        "altnames": [
+            "azure monitor"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "monitoring"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ffffff",
+        "aliases": []
+    },
+    {
+        "name": "azureopenai",
+        "altnames": [
+            "azure openai"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#3492e3",
+        "aliases": []
+    },
+    {
+        "name": "azurepostgres",
+        "altnames": [
+            "azure database for postgresql"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "postgres",
+            "flexible",
+            "server"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#f2f2f2",
+        "aliases": []
+    },
+    {
+        "name": "azureservicebus",
+        "altnames": [
+            "azure service bus"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "queues",
+            "topics"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#949494",
+        "aliases": []
+    },
+    {
         "name": "azuresqldatabase",
         "altnames": [
             "azure-sql-database"
@@ -1177,6 +2305,96 @@
             ]
         },
         "color": "#005ba1",
+        "aliases": []
+    },
+    {
+        "name": "azurestorageaccounts",
+        "altnames": [
+            "azure storage accounts"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "account"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#37c2b1",
+        "aliases": []
+    },
+    {
+        "name": "azuresynapse",
+        "altnames": [
+            "azure synapse analytics"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "data",
+            "warehouse"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#0078d4",
+        "aliases": []
+    },
+    {
+        "name": "azurevm",
+        "altnames": [
+            "azure virtual machines"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "vm",
+            "compute"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#5ea0ef",
+        "aliases": []
+    },
+    {
+        "name": "azurevnet",
+        "altnames": [
+            "azure virtual network"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "vnet"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#1490df",
         "aliases": []
     },
     {
@@ -2372,9 +3590,12 @@
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "plain"
             ],
-            "font": []
+            "font": [
+                "plain"
+            ]
         },
         "color": "#4285F4",
         "aliases": []
@@ -2626,6 +3847,32 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "computeengine",
+        "altnames": [
+            "google cloud compute engine"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "gce",
+            "virtual",
+            "machines",
+            "vm",
+            "virtuais"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ea4335",
+        "aliases": []
     },
     {
         "name": "confluence",
@@ -3787,6 +5034,26 @@
         "aliases": []
     },
     {
+        "name": "echo",
+        "altnames": [],
+        "tags": [
+            "go",
+            "web",
+            "framework"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#00afd1",
+        "aliases": []
+    },
+    {
         "name": "eclipse",
         "altnames": [
             "Eclipse IDE"
@@ -3879,6 +5146,31 @@
         },
         "color": "#47848f",
         "aliases": []
+    },
+    {
+        "name": "elevenlabs",
+        "altnames": [],
+        "tags": [
+            "voice",
+            "speech",
+            "audio",
+            "ai"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "eleventy",
@@ -4918,22 +6210,503 @@
         ]
     },
     {
-        "name": "gemini",
+        "name": "gcpalloydb",
         "altnames": [
-            "google gemini"
+            "google cloud alloydb"
         ],
         "tags": [
-            "google",
-            "ai",
-            "llm"
+            "google cloud",
+            "cloud",
+            "postgresql",
+            "postgres"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#34a853",
+        "aliases": []
+    },
+    {
+        "name": "gcpapigee",
+        "altnames": [
+            "google cloud apigee"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "api",
+            "management"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#4285f4",
+        "aliases": []
+    },
+    {
+        "name": "gcpartifactregistry",
+        "altnames": [
+            "google cloud artifact registry"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "container"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#3367d6",
+        "aliases": []
+    },
+    {
+        "name": "gcpbigquery",
+        "altnames": [
+            "google cloud bigquery"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "big",
+            "query",
+            "sql",
+            "analytics",
+            "warehouse",
+            "bq"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#34a853",
+        "aliases": []
+    },
+    {
+        "name": "gcpbigtable",
+        "altnames": [
+            "google cloud bigtable"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "nosql",
+            "wide",
+            "column"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
+        "name": "gcpbuild",
+        "altnames": [
+            "google cloud build"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "pipelines"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
+        "name": "gcpdataflow",
+        "altnames": [
+            "google cloud dataflow"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "apache",
+            "beam",
+            "pipelines"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
+        "name": "gcpfirestore",
+        "altnames": [
+            "google cloud firestore"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "firebase",
+            "nosql"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
+        "name": "gcpfunctions",
+        "altnames": [
+            "google cloud run functions"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "serverless"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
+        "name": "gcpgke",
+        "altnames": [
+            "google cloud kubernetes engine"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "gke",
+            "containers"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ea4335",
+        "aliases": []
+    },
+    {
+        "name": "gcplogging",
+        "altnames": [
+            "google cloud logging"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "stackdriver",
+            "logs"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#669df6",
+        "aliases": []
+    },
+    {
+        "name": "gcplooker",
+        "altnames": [
+            "google cloud looker"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "business",
+            "intelligence",
+            "dashboards"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#fbbc04",
+        "aliases": []
+    },
+    {
+        "name": "gcpmemorystore",
+        "altnames": [
+            "google cloud memorystore"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "redis",
+            "memcached"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#669df6",
+        "aliases": []
+    },
+    {
+        "name": "gcpmonitoring",
+        "altnames": [
+            "google cloud monitoring"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "stackdriver",
+            "metrics"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#669df6",
+        "aliases": []
+    },
+    {
+        "name": "gcppubsub",
+        "altnames": [
+            "google cloud pub/sub"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "pubsub",
+            "pub",
+            "sub",
+            "messaging"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
+        "name": "gcpscheduler",
+        "altnames": [
+            "google cloud scheduler"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "cron",
+            "jobs"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#669df6",
+        "aliases": []
+    },
+    {
+        "name": "gcpsecretmanager",
+        "altnames": [
+            "google cloud secret manager"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "secrets"
         ],
         "versions": {
             "svg": [
                 "original"
             ],
-            "font": []
+            "font": [
+                "original"
+            ]
         },
-        "color": "#3186FF",
+        "color": "#4285f4",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "gcpspanner",
+        "altnames": [
+            "google cloud spanner"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "distributed",
+            "sql"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#34a853",
+        "aliases": []
+    },
+    {
+        "name": "gcpsql",
+        "altnames": [
+            "google cloud sql"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "mysql",
+            "postgres",
+            "server"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#4285f4",
+        "aliases": []
+    },
+    {
+        "name": "gcpstorage",
+        "altnames": [
+            "google cloud storage"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "gcs",
+            "buckets",
+            "object"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ea4335",
+        "aliases": []
+    },
+    {
+        "name": "gemini",
+        "altnames": [
+            "google gemini"
+        ],
+        "tags": [
+            "AI",
+            "llm",
+            "assistant"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#3581E5",
         "aliases": []
     },
     {
@@ -6302,29 +8075,6 @@
         "color": "#00c6e2",
         "aliases": []
     },
-	{
-        "name": "idris",
-        "altnames": ["idris2"],
-        "tags": [
-			"language", 
-			"functional"
-		],
-        "versions": {
-            "svg": [
-				"original"
-			],
-            "font": [
-				"original"
-			]
-        },
-        "color": "#8a0819",
-        "aliases": [
-            {
-                "base": "original",
-                "alias": "plain"
-            }
-        ]
-    },
     {
         "name": "icinga",
         "altnames": [],
@@ -6346,6 +8096,29 @@
         },
         "color": "#ffffff",
         "aliases": []
+    },
+	{
+        "name": "idris",
+        "altnames": ["idris2"],
+        "tags": [
+			"language",
+			"functional"
+		],
+        "versions": {
+            "svg": [
+				"original"
+			],
+            "font": [
+				"original"
+			]
+        },
+        "color": "#8a0819",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "ie10",
@@ -8534,6 +10307,26 @@
         "aliases": []
     },
     {
+        "name": "meshy",
+        "altnames": [],
+        "tags": [
+            "3d",
+            "modeling",
+            "ai"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#c5f955",
+        "aliases": []
+    },
+    {
         "name": "metabase",
         "altnames": [],
         "tags": [
@@ -10000,6 +11793,55 @@
         ]
     },
     {
+        "name": "onesignal",
+        "altnames": [],
+        "tags": [
+            "push",
+            "notifications",
+            "messaging"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#051b2c",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "openai",
+        "altnames": [],
+        "tags": [
+            "ai",
+            "llm",
+            "models",
+            "api"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "openal",
         "altnames": [],
         "tags": [
@@ -10963,10 +12805,17 @@
             "svg": [
                 "original"
             ],
-            "font": []
+            "font": [
+                "original"
+            ]
         },
         "color": "#E5A42A",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "postman",
@@ -12376,9 +14225,7 @@
     },
     {
         "name": "revenuecat",
-        "altnames": [
-            "revenue cat"
-        ],
+        "altnames": [],
         "tags": [
             "mobile",
             "subscriptions",
@@ -12388,10 +14235,17 @@
             "svg": [
                 "original"
             ],
-            "font": []
+            "font": [
+                "original"
+            ]
         },
         "color": "#F25A5A",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "rexx",
@@ -13815,10 +15669,17 @@
             "svg": [
                 "original"
             ],
-            "font": []
+            "font": [
+                "original"
+            ]
         },
         "color": "#635BFF",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "styledcomponents",
@@ -13927,6 +15788,30 @@
             {
                 "base": "original-wordmark",
                 "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
+        "name": "suno",
+        "altnames": [],
+        "tags": [
+            "music",
+            "audio",
+            "ai"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
             }
         ]
     },
@@ -14204,6 +16089,47 @@
         },
         "color": "#f92a20",
         "aliases": []
+    },
+    {
+        "name": "tanstack",
+        "altnames": [
+            "tanStack query",
+            "react query",
+            "tanstack router",
+            "tanstack start",
+            "tanstack table"
+        ],
+        "tags": [
+            "library",
+            "framework",
+            "react",
+            "frontend",
+            "data-fetching",
+            "state-management",
+            "router",
+            "typescript"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#ece8d1",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "tauri",
@@ -15224,10 +17150,17 @@
             "svg": [
                 "original"
             ],
-            "font": []
+            "font": [
+                "original"
+            ]
         },
         "color": "#FFCF3E",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "uv",
@@ -15521,8 +17454,7 @@
     {
         "name": "vertexai",
         "altnames": [
-            "vertex ai",
-            "google cloud vertex ai"
+            "vertex ai"
         ],
         "tags": [
             "google cloud",
@@ -15531,9 +17463,12 @@
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "plain"
             ],
-            "font": []
+            "font": [
+                "plain"
+            ]
         },
         "color": "#4285F4",
         "aliases": []
@@ -16200,6 +18135,32 @@
         },
         "color": "#1C78C0",
         "aliases": []
+    },
+    {
+        "name": "websockets",
+        "altnames": [
+            "websocket"
+        ],
+        "tags": [
+            "websocket",
+            "protocol",
+            "realtime"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#231f20",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "webstorm",

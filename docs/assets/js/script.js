@@ -6,7 +6,7 @@ var devicon = angular.module('devicon', ['ngSanitize', 'ngAnimate']);
 ||==============================================================
 */
 
-devicon.controller('IconListCtrl', function($scope, $http, $compile) {
+devicon.controller('IconListCtrl', function($scope, $http, $compile, $q) {
 
   // Determination of the latest release tagging
   // which is used for showing in the header of the page
@@ -39,8 +39,17 @@ devicon.controller('IconListCtrl', function($scope, $http, $compile) {
 
   $scope.baseUrl = baseUrl
 
-  // Get devicon.json
-  $http.get(baseUrl + 'devicon.json').success(function(data) {
+  // A contribution can include a font-ready SVG ahead of the next font build.
+  var publishedGlyphs = $http.get(baseUrl + 'devicon.min.css').then(function(response) {
+    var selectors = response.data.match(/\.devicon-[a-z0-9-]+(?=::?before)/g) || [];
+    return new Set(selectors);
+  }, function() {
+    return new Set();
+  });
+
+  $q.all([$http.get(baseUrl + 'devicon.json'), publishedGlyphs]).then(function(results) {
+    var data = results[0].data;
+    var glyphs = results[1];
 
     /*
     | Re-format devicon.json
@@ -73,34 +82,16 @@ devicon.controller('IconListCtrl', function($scope, $http, $compile) {
         name: devicon.name,
         altnames: devicon.altnames,
         svg: devicon.versions.svg,
-        font: devicon.versions.font,
+        font: devicon.versions.font.filter(function(version) {
+          return glyphs.has('.devicon-' + devicon.name + '-' + version);
+        }),
         main: ""
       };
 
       $scope.totalFonts += devicon.versions.font.length + devicon.versions.svg.length;
 
-      // Loop through devicon.json icons
-      for (var i = 0; i < devicon.versions.font.length; i++) {
-
-        // Store all versions that should become main in order
-        var mainVersionsArray = [
-          "plain",
-          "line",
-          "original",
-          "plain-wordmark",
-          "line-wordmark",
-          "original-wordmark",
-        ];
-
-        // Loop through mainVersionsArray
-        for (var j = 0; j < mainVersionsArray.length; j++) {
-
-          // Check if icon version can be "main", if not continue, if yes break the loops
-          if (devicon.name + devicon.versions.font[i] == devicon.name + mainVersionsArray[j]) {
-            icon.main = devicon.name + "-" + devicon.versions.font[i];
-            i = 99999; // break first loop (and second)
-          }
-        }
+      if (icon.font.length) {
+        icon.main = icon.name + '-' + icon.font[0];
       }
 
       // Push new icon format to $scope.icons
