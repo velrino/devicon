@@ -1311,6 +1311,35 @@
         ]
     },
     {
+        "name": "awsec2",
+        "altnames": [
+            "aws ec2"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "elastic",
+            "compute",
+            "instances",
+            "vm"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
