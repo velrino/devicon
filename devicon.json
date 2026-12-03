@@ -15792,6 +15792,30 @@
         ]
     },
     {
+        "name": "suno",
+        "altnames": [],
+        "tags": [
+            "music",
+            "audio",
+            "ai"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "supabase",
         "altnames": [],
         "tags": [
