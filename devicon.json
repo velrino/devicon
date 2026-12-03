@@ -1838,6 +1838,33 @@
         ]
     },
     {
+        "name": "awsvpc",
+        "altnames": [
+            "aws vpc"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "virtual",
+            "private"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#8C4FFF",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
