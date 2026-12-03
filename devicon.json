@@ -6536,6 +6536,31 @@
         "aliases": []
     },
     {
+        "name": "gcppubsub",
+        "altnames": [
+            "google cloud pub/sub"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "pubsub",
+            "pub",
+            "sub",
+            "messaging"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
