@@ -2376,6 +2376,28 @@
         "aliases": []
     },
     {
+        "name": "azurevnet",
+        "altnames": [
+            "azure virtual network"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "vnet"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#1490df",
+        "aliases": []
+    },
+    {
         "name": "babel",
         "altnames": [
             "babeljs"
