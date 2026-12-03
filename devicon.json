@@ -6657,6 +6657,30 @@
         "aliases": []
     },
     {
+        "name": "gcpstorage",
+        "altnames": [
+            "google cloud storage"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "gcs",
+            "buckets",
+            "object"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ea4335",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
