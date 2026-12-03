@@ -11817,6 +11817,31 @@
         ]
     },
     {
+        "name": "openai",
+        "altnames": [],
+        "tags": [
+            "ai",
+            "llm",
+            "models",
+            "api"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "openal",
         "altnames": [],
         "tags": [
