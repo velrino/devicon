@@ -1508,6 +1508,33 @@
         ]
     },
     {
+        "name": "awsfargate",
+        "altnames": [
+            "aws fargate"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "serverless",
+            "containers"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#ED7100",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
