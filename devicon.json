@@ -6278,6 +6278,33 @@
         "aliases": []
     },
     {
+        "name": "gcpbigquery",
+        "altnames": [
+            "google cloud bigquery"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "big",
+            "query",
+            "sql",
+            "analytics",
+            "warehouse",
+            "bq"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#34a853",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
