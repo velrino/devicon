@@ -2308,6 +2308,28 @@
         "aliases": []
     },
     {
+        "name": "azurestorageaccounts",
+        "altnames": [
+            "azure storage accounts"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "account"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#37c2b1",
+        "aliases": []
+    },
+    {
         "name": "babel",
         "altnames": [
             "babeljs"
