@@ -2148,6 +2148,30 @@
         "aliases": []
     },
     {
+        "name": "azurefunctions",
+        "altnames": [
+            "azure functions"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "serverless",
+            "function",
+            "apps"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#1490df",
+        "aliases": []
+    },
+    {
         "name": "azuresqldatabase",
         "altnames": [
             "azure-sql-database"
