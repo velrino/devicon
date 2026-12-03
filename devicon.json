@@ -1755,6 +1755,34 @@
         ]
     },
     {
+        "name": "awssns",
+        "altnames": [
+            "aws sns"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "simple",
+            "notification",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
