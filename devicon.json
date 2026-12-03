@@ -5034,6 +5034,26 @@
         "aliases": []
     },
     {
+        "name": "echo",
+        "altnames": [],
+        "tags": [
+            "go",
+            "web",
+            "framework"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#00afd1",
+        "aliases": []
+    },
+    {
         "name": "eclipse",
         "altnames": [
             "Eclipse IDE"
