@@ -6443,6 +6443,29 @@
         "aliases": []
     },
     {
+        "name": "gcplogging",
+        "altnames": [
+            "google cloud logging"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "stackdriver",
+            "logs"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#669df6",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
