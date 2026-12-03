@@ -6633,6 +6633,30 @@
         "aliases": []
     },
     {
+        "name": "gcpsql",
+        "altnames": [
+            "google cloud sql"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "mysql",
+            "postgres",
+            "server"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#4285f4",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
