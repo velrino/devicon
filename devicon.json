@@ -6610,6 +6610,29 @@
         ]
     },
     {
+        "name": "gcpspanner",
+        "altnames": [
+            "google cloud spanner"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "distributed",
+            "sql"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#34a853",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
