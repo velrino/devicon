@@ -17454,8 +17454,7 @@
     {
         "name": "vertexai",
         "altnames": [
-            "vertex ai",
-            "google cloud vertex ai"
+            "vertex ai"
         ],
         "tags": [
             "google cloud",
@@ -17464,9 +17463,12 @@
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "plain"
             ],
-            "font": []
+            "font": [
+                "plain"
+            ]
         },
         "color": "#4285F4",
         "aliases": []
