@@ -1618,6 +1618,34 @@
         ]
     },
     {
+        "name": "awsrds",
+        "altnames": [
+            "aws rds"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "relational",
+            "database",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#C925D1",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
