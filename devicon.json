@@ -1424,6 +1424,34 @@
         ]
     },
     {
+        "name": "awselasticache",
+        "altnames": [
+            "aws elasticache"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "redis",
+            "valkey",
+            "memcached"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#C925D1",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
