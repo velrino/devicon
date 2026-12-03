@@ -2263,6 +2263,29 @@
         "aliases": []
     },
     {
+        "name": "azureservicebus",
+        "altnames": [
+            "azure service bus"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "queues",
+            "topics"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#949494",
+        "aliases": []
+    },
+    {
         "name": "azuresqldatabase",
         "altnames": [
             "azure-sql-database"
