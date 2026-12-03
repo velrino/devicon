@@ -1783,6 +1783,34 @@
         ]
     },
     {
+        "name": "awssqs",
+        "altnames": [
+            "aws sqs"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "simple",
+            "queue",
+            "service"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#E7157B",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
