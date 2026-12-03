@@ -6305,6 +6305,30 @@
         "aliases": []
     },
     {
+        "name": "gcpbigtable",
+        "altnames": [
+            "google cloud bigtable"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "nosql",
+            "wide",
+            "column"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#aecbfa",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
