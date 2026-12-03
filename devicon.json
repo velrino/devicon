@@ -1535,6 +1535,35 @@
         ]
     },
     {
+        "name": "awsiam",
+        "altnames": [
+            "aws iam"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "identity",
+            "and",
+            "access",
+            "management"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#DD344C",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
