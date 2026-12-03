@@ -1933,6 +1933,29 @@
         "aliases": []
     },
     {
+        "name": "azureaks",
+        "altnames": [
+            "azure kubernetes service"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "aks",
+            "containers"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#341a6e",
+        "aliases": []
+    },
+    {
         "name": "azuredatafactory",
         "altnames": [
             "azure data factory"
