@@ -1143,6 +1143,35 @@
         ]
     },
     {
+        "name": "awsbedrock",
+        "altnames": [
+            "aws bedrock"
+        ],
+        "tags": [
+            "aws",
+            "cloud",
+            "foundation",
+            "models",
+            "generative",
+            "ai"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#01A88D",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "axios",
         "altnames": [],
         "tags": [
