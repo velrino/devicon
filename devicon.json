@@ -6466,6 +6466,30 @@
         "aliases": []
     },
     {
+        "name": "gcplooker",
+        "altnames": [
+            "google cloud looker"
+        ],
+        "tags": [
+            "google cloud",
+            "cloud",
+            "business",
+            "intelligence",
+            "dashboards"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#fbbc04",
+        "aliases": []
+    },
+    {
         "name": "gemini",
         "altnames": [
             "google gemini"
